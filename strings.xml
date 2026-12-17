@@ -1,0 +1,5 @@
+<resources>
+ <string name="app_name">Glass Battery Widget</string>
+ <string name="widget_desc">Battery, RAM and storage at a glance</string>
+ <string name="setup">1. Tap \"Add widget\" below, or long-press your home screen, choose Widgets, then Glass Battery Widget.\n\n2. Long-press the widget and drag its edges. Small shows the battery. About 4×3 cells or more shows everything.\n\n3. Tap ↻ to refresh. Tap the widget to open this app.\n\n4. Live mode updates the widget as soon as you plug in or unplug. It runs a quiet background service. Turn it on again after a restart.\n\nWithout Live mode the widget refreshes about every 30 minutes. Your data never leaves the phone.</string>
+</resources>

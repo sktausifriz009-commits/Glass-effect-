@@ -1,0 +1,10 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/glass" android:padding="10dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center">
+<FrameLayout android:layout_width="76dp" android:layout_height="76dp">
+ <ImageView android:id="@+id/ring" android:layout_width="match_parent" android:layout_height="match_parent"/>
+ <TextView android:id="@+id/percent" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:textSize="20sp" android:textColor="#FFFFFF" android:fontFamily="sans-serif-light"/>
+</FrameLayout>
+<TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="11sp" android:textColor="#CCFFFFFF" android:maxLines="1" android:ellipsize="end" android:gravity="center"/>
+</LinearLayout>
+<TextView android:id="@+id/refresh" android:layout_width="36dp" android:layout_height="36dp" android:layout_gravity="top|end" android:gravity="center" android:text="↻" android:textSize="20sp" android:textColor="#FFFFFF" android:contentDescription="Refresh"/>
+</FrameLayout>
